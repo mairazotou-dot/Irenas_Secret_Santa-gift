@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Irena's mini ipod</title>
+  <link rel="icon" type="image/png" href="star.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="star" viewBox="0 0 24 24">
+      <polygon points="12.00,0.40 14.59,8.44 23.03,8.42 16.18,13.36 18.82,21.38 12.00,16.40 5.18,21.38 7.82,13.36 0.97,8.42 9.41,8.44"/>
+    </symbol>
+  </svg>
+
+
+
+
+
+  <section id="intro" class="intro">
+    <img class="intro-stars" src="assets/stars.png" alt="" onerror="this.style.display='none'">
+    <h1>WELCOME TO<br>IRENA’S<br>MINI<br>IPOD</h1>
+    <button id="enter" class="enter" type="button" aria-label="Press to open">
+      <img src="assets/play.gif" alt="">
+    </button>
+    <p class="press">(press to open)</p>
+    <p class="by">by Ira<br>˖ ݁♬⋆.˚𝄞</p>
+  </section>
+
+
+
+
+
+  <main id="main" class="main" hidden>
+    <div class="stage">
+
+    
+
+
+      
+      <svg class="star s1" viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg>
+      <svg class="star s2 o" viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg>
+      <svg class="star s3" viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg>
+      <svg class="star s4 o" viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg>
+      <svg class="star s5" viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg>
+      <svg class="star s6 o" viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg>
+
+      <!-- shelves -->
+      <section id="shelves" class="shelves">
+        <h2 class="title">★ Discography ★</h2>
+        <div id="rows"></div>
+        <p class="hint">
+          <span class="only-mobile">(pick your album)</span>
+          <span class="only-desktop">(pick your album)</span>
+        </p>
+      </section>
+
+      <!-- ipod + controls -->
+      <section class="ipod-col">
+        <div id="ipod" class="ipod">
+          <img class="ipod-img" src="assets/ipod.png" alt="Irena's mini ipod">
+
+         
+          <div class="screen-text" aria-live="polite">
+            <div id="scrTitle" class="scr-title">pick an album</div>
+            <div id="scrArtist" class="scr-artist">from the shelf</div>
+          </div>
+
+          <img class="eq" src="assets/play.gif" alt="">
+        </div>
+
+        <div class="controls" role="group" aria-label="Player controls">
+          <button id="btnPrev" class="cbtn" type="button" aria-label="Previous song" data-tip="previous song">
+            <svg viewBox="0 0 24 24"><path d="M6 5h2.5v14H6zM20 5v14L9.5 12z"/></svg>
+          </button>
+          <button id="btnPlay" class="cbtn" type="button" aria-label="Play" data-tip="play">
+            <svg viewBox="0 0 24 24"><path d="M7 4.5v15L20 12z"/></svg>
+          </button>
+          <button id="btnPause" class="cbtn" type="button" aria-label="Pause" data-tip="pause">
+            <svg viewBox="0 0 24 24"><path d="M6 4.5h4.5v15H6zM13.5 4.5H18v15h-4.5z"/></svg>
+          </button>
+          <button id="btnNext" class="cbtn" type="button" aria-label="Next song" data-tip="next song">
+            <svg viewBox="0 0 24 24"><path d="M15.5 5H18v14h-2.5zM4 5l10.5 7L4 19z"/></svg>
+          </button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
